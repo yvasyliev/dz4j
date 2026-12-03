@@ -1,6 +1,6 @@
 [versions]
 assertj = "3.27.7"
-checkstyle = "14.4.0"
+checkstyle = "14.5.0"
 errorprone = "2.53.0"
 errorpronePlugin = "5.2.0"
 feign = "13.18"
