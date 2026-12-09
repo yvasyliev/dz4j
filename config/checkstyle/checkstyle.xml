@@ -28,6 +28,7 @@
             <property name="file" value="${config_loc}/checkstyle-xpath-suppressions.xml"/>
         </module>
 
+        <module name="AbbreviationAsWordInName"/>
         <module name="AbstractClassName"/>
         <module name="AnnotationUseStyle"/>
         <module name="ArrayTypeStyle"/>
