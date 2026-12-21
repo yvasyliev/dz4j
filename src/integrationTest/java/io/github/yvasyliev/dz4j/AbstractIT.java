@@ -29,9 +29,9 @@ abstract class AbstractIT {
     protected static final String ACCESS_TOKEN = "test_access_token";
 
     @SuppressWarnings("checkstyle:DeclarationOrder")
-    protected static final JsonMapper MAPPER = Customizer.customize(
-                    new DeezerJsonMapperBuilder(), AbstractIT::testJsonMapper)
-            .build();
+    protected static final JsonMapper MAPPER =
+            Customizer.customize(new DeezerJsonMapperBuilder(), AbstractIT::testJsonMapper)
+                    .build();
 
     protected static void testJsonMapper(DeezerJsonMapperBuilder builder) {
         builder.handlerInstantiator(hi -> hi.expiresConverter(converter -> converter.clock(CLOCK)));
