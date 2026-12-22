@@ -16,7 +16,7 @@ sevntuCheckstyle = "1.44.1"
 shadow = "9.6.1"
 sonarqube = "7.6.0.18749"
 spotless = "8.12.0"
-wiremock = "3.13.2"
+wiremock = "3.13.3"
 
 [plugins]
 lombok = { id = "io.freefair.lombok", version.ref = "lombok" }
